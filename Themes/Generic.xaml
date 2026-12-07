@@ -198,8 +198,8 @@
                                            RenderOptions.BitmapScalingMode="HighQuality" VerticalAlignment="Center"/>
                                     <Grid VerticalAlignment="Center">
                                         <!-- Windows 7 drew one soft white pill behind the whole title, not a glow around each letter -->
-                                        <Border Background="White" CornerRadius="9" Margin="-10,1,-10,0" Opacity="0.62" IsHitTestVisible="False">
-                                            <Border.Effect><BlurEffect Radius="11" KernelType="Gaussian"/></Border.Effect>
+                                        <Border Background="White" CornerRadius="9" Margin="-8,2,-8,1" Opacity="0.36" IsHitTestVisible="False">
+                                            <Border.Effect><BlurEffect Radius="12" KernelType="Gaussian"/></Border.Effect>
                                         </Border>
                                         <TextBlock Text="{TemplateBinding Title}" Foreground="Black" FontFamily="Segoe UI" FontSize="12"
                                                    TextOptions.TextFormattingMode="Display"/>
