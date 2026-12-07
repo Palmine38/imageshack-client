@@ -26,6 +26,12 @@
     <BitmapImage x:Key="Ico.Cle" UriSource="pack://application:,,,/Images/icones/cle.png"/>
     <BitmapImage x:Key="Ico.Ok" UriSource="pack://application:,,,/Images/icones/ok.png"/>
     <BitmapImage x:Key="Ico.Attention" UriSource="pack://application:,,,/Images/icones/attention.png"/>
+    <BitmapImage x:Key="Ico.Fichiers" UriSource="pack://application:,,,/Images/icones/fichiers.png"/>
+    <BitmapImage x:Key="Ico.PlusVus" UriSource="pack://application:,,,/Images/icones/plus-vus.png"/>
+    <BitmapImage x:Key="Ico.PlusLourds" UriSource="pack://application:,,,/Images/icones/plus-lourds.png"/>
+    <BitmapImage x:Key="Ico.Activite" UriSource="pack://application:,,,/Images/icones/activite.png"/>
+    <BitmapImage x:Key="Ico.Repartitions" UriSource="pack://application:,,,/Images/icones/repartitions.png"/>
+    <BitmapImage x:Key="Ico.Service" UriSource="pack://application:,,,/Images/icones/service.png"/>
     <BitmapImage x:Key="Ico.Erreur" UriSource="pack://application:,,,/Images/icones/erreur.png"/>
 
     <!-- 48 px icons shown at 16 or 32 px: smooth downscaling -->

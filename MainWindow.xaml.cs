@@ -55,7 +55,7 @@ public partial class MainWindow : FenetreAero
         new("gif", "Héberger un GIF", "Upload a GIF", "envoyer", "Ico.Gif", "/upload-gif"),
         new("video", "Héberger une vidéo", "Upload a video", "envoyer", "Ico.Video", "/upload-video"),
         new("capture", "Héberger une capture", "Upload a screenshot", "envoyer", "Ico.Tableau", "/upload-screenshot"),
-        new("multiple", "Envoi multiple", "Bulk upload", "envoyer", "Ico.Camembert", "/bulk-upload"),
+        new("multiple", "Envoi multiple", "Bulk upload", "envoyer", "Ico.Fichiers", "/bulk-upload"),
         new("url", "Depuis une URL", "From a URL", "envoyer", "Ico.Globe", "/#url"),
         new("youtube", "YouTube Downloader", "YouTube Downloader", "envoyer", "Ico.YouTube", "/youtube-downloader"),
         new("mes-images", "Historique", "History", "mes", "Ico.Horloge", "/my-images"),

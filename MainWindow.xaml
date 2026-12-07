@@ -121,13 +121,17 @@
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
 
-                        <ListBox x:Name="Navigation" Background="#DFECF4" BorderThickness="0" Padding="2,6,2,6"
+                        <ListBox x:Name="Navigation" Background="#FDFDFD" BorderThickness="0" Padding="2,6,2,6"
                                  ItemContainerStyle="{StaticResource ElementNav}" SelectionChanged="Navigation_SelectionChanged"
                                  ScrollViewer.HorizontalScrollBarVisibility="Disabled">
                             <ListBox.ItemTemplate>
                                 <DataTemplate>
                                     <StackPanel Orientation="Horizontal" Margin="{Binding Retrait}">
-                                        <Image Source="{Binding Icone}" Width="16" Height="16" Margin="0,0,6,0"/>
+                                        <Image Source="{Binding Icone}" Width="20" Height="20" Margin="0,0,6,0">
+                                            <Image.Effect>
+                                                <DropShadowEffect BlurRadius="3" ShadowDepth="1" Direction="270" Opacity="0.4" Color="#203040"/>
+                                            </Image.Effect>
+                                        </Image>
                                         <TextBlock Text="{Binding Titre}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </DataTemplate>
@@ -138,7 +142,7 @@
                                       ResizeBehavior="PreviousAndNext" ShowsPreview="False">
                             <GridSplitter.Template>
                                 <ControlTemplate TargetType="GridSplitter">
-                                    <Border Background="#DFECF4" BorderBrush="#D5DFE5" BorderThickness="0,0,1,0"/>
+                                    <Border Background="#FDFDFD" BorderBrush="#D5DFE5" BorderThickness="0,0,1,0"/>
                                 </ControlTemplate>
                             </GridSplitter.Template>
                         </GridSplitter>
