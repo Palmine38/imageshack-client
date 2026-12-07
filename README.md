@@ -4,6 +4,8 @@ The ImageShack image and video host as a native Windows desktop app (WPF, .NET 1
 
 It does everything the [website](https://imageshack.vercel.app) does, with the same pages and the same links. It is the public counterpart of [ImageShack Admin](https://github.com/Palmine38/imageshack-soft), whose window and theme it reuses.
 
+**[Download ImageShackClient.exe](https://github.com/Palmine38/imageshack-client/releases/latest/download/ImageShackClient.exe)** (Windows 10 or 11, 64-bit, nothing to install)
+
 ![Upload page](docs/envoi.png)
 
 ## Features
