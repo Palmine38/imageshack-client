@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>ImageShackClient</AssemblyName>
+    <RootNamespace>ImageShackClient</RootNamespace>
+    <ApplicationIcon>Images\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Product>ImageShack</Product>
+    <AssemblyTitle>ImageShack</AssemblyTitle>
+    <Company>Palmine &amp; Antquu</Company>
+    <Authors>Palmine &amp; Antquu</Authors>
+    <Copyright>GPL-3.0-or-later</Copyright>
+    <Version>1.0.0</Version>
+    <SatelliteResourceLanguages>fr</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <!-- dotnet publish -c Release: one ImageShackClient.exe that needs nothing installed -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\*.png;Images\*.jpg" />
+    <Resource Include="Images\app.ico" />
+    <Resource Include="Images\icones\*.png" />
+    <EmbeddedResource Include="Contenu\*.xml;Contenu\*.json" LogicalName="Contenu.%(Filename)%(Extension)" />
+    <None Remove="outils\**" />
+  </ItemGroup>
+
+</Project>

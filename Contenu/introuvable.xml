@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copied from the ImageShack website (404.html) by outils/extraire.mjs -->
+<page>
+    <div class="carte">
+      <h1 class="titre-page"><span data-l="fr">Cette page est introuvable</span><span data-l="en">This page can't be found</span></h1>
+      <div class="texte">
+        <p><span data-l="fr">La page que vous cherchez n'existe pas ou a été déplacée. Vous pouvez :</span><span data-l="en">The page you're looking for doesn't exist or has moved. You can:</span></p>
+        <ul class="puces">
+          <li><a href="/"><span data-l="fr">Revenir à l'accueil d'ImageShack</span><span data-l="en">Go back to the ImageShack home page</span></a></li>
+          <li><a href="/my-images"><span data-l="fr">Retrouver mes images</span><span data-l="en">Find my images</span></a></li>
+          <li><a href="/help"><span data-l="fr">Consulter l'aide</span><span data-l="en">Read the help</span></a></li>
+        </ul>
+        <p><a href="/#upload" class="btn-bleu"><span data-l="fr">Envoyer une image</span><span data-l="en">Upload an image</span></a></p>
+      </div>
+    </div>
+  </page>
