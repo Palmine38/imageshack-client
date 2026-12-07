@@ -334,7 +334,7 @@ public sealed class Rendu
                 cible.Add(new Run(TexteBrut(e)) { FontFamily = new FontFamily("Consolas"), Background = new SolidColorBrush(Color.FromRgb(0xEE, 0xF2, 0xF7)) });
                 return;
             case "sup":
-                cible.Add(new Run(TexteBrut(e)) { FontSize = 9, FontWeight = FontWeights.Bold, Foreground = new SolidColorBrush(Color.FromRgb(0xE8, 0x6A, 0x0C)), BaselineAlignment = BaselineAlignment.Superscript });
+                cible.Add(new Run(TexteBrut(e)) { FontSize = 9, FontWeight = FontWeights.Bold, Foreground = new SolidColorBrush(Color.FromRgb(0x2C, 0x6D, 0xB5)), BaselineAlignment = BaselineAlignment.Superscript });
                 return;
             case "span" when A(e, "js-domaine"):
                 cible.Add(new Run("imageshack.vercel.app"));

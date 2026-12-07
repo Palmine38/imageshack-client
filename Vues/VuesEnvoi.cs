@@ -93,7 +93,7 @@ public sealed class VueEnvoi : UserControl, IVue
     {
         var p = new StackPanel { HorizontalAlignment = HorizontalAlignment.Center };
         var t = rendu.Paragraphe(XElement.Parse("<p>" + titre + "</p>").Nodes(), new Thickness(0, 0, 0, 6), 22, Ui.Pinceau("Texte.Bleu"));
-        foreach (var r in t.Inlines.OfType<System.Windows.Documents.Run>().Skip(1).Where((_, i) => i % 2 == 0)) r.Foreground = new SolidColorBrush(Color.FromRgb(0xE3, 0x6C, 0x0A));
+        foreach (var r in t.Inlines.OfType<System.Windows.Documents.Run>().Skip(1).Where((_, i) => i % 2 == 0)) r.Foreground = new SolidColorBrush(Color.FromRgb(0x2C, 0x6D, 0xB5));
         t.TextAlignment = TextAlignment.Center;
         p.Children.Add(t);
         var s = rendu.Paragraphe(XElement.Parse("<p>" + sous + "</p>").Nodes(), new Thickness(0, 0, 0, 12), 12.5, Ui.Pinceau("Texte.Gris"));
