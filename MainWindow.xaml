@@ -21,15 +21,18 @@
                 <ColumnDefinition Width="Auto"/>
             </Grid.ColumnDefinitions>
 
-            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="1,0,6,2" WindowChrome.IsHitTestVisibleInChrome="True">
-                <Button x:Name="Precedent" Style="{StaticResource Orbe}" Click="Precedent_Click" IsEnabled="False"
-                        Tag="M0,5 L5,0 V3 H11 V7 H5 V10 Z"/>
-                <Button x:Name="Suivant" Style="{StaticResource Orbe}" Click="Suivant_Click" IsEnabled="False" Margin="-2,0,0,0"
-                        Tag="M11,5 L6,0 V3 H0 V7 H6 V10 Z"/>
-                <Button x:Name="BoutonRecents" Style="{StaticResource BoutonAdresse}" Padding="2,8" Click="Historique_Click">
-                    <Path Data="M0,0 L7,0 L3.5,4 Z" Fill="#1E395B"/>
-                </Button>
-            </StackPanel>
+            <Grid VerticalAlignment="Center" Margin="1,0,6,2" WindowChrome.IsHitTestVisibleInChrome="True">
+                <Border Style="{StaticResource BandeOrbes}"/>
+                <StackPanel Orientation="Horizontal">
+                    <Button x:Name="Precedent" Style="{StaticResource Orbe}" Click="Precedent_Click" IsEnabled="False"
+                            Tag="M0,6 L6.5,0 V4 H13 V8 H6.5 V12 Z"/>
+                    <Button x:Name="Suivant" Style="{StaticResource Orbe}" Click="Suivant_Click" IsEnabled="False" Margin="1,0,0,0"
+                            Tag="M13,6 L6.5,0 V4 H0 V8 H6.5 V12 Z"/>
+                    <Button x:Name="BoutonRecents" Style="{StaticResource BoutonAdresse}" Padding="3,8" Margin="1,0,0,0" Click="Historique_Click">
+                        <Path Style="{StaticResource FlecheRecents}"/>
+                    </Button>
+                </StackPanel>
+            </Grid>
 
             <!-- Address bar (breadcrumb) -->
             <Border Grid.Column="1" Style="{StaticResource ChampVerre}" Margin="0,0,0,2" WindowChrome.IsHitTestVisibleInChrome="True">
